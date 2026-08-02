@@ -1,0 +1,22 @@
+body{
+    font-family: "IBM Plex Mono", monospace;
+    margin:0;
+    background: radial-gradient(ellipse at top, #1c1a16 0%, #0f0d0b 70%) ;
+    color:white;
+    padding: 50px;
+}
+
+#addBtn, .delBtn{
+    background-color: rgb(31, 31, 9);
+    color: white;
+    margin: 5px;
+}
+
+#username{
+    letter-spacing:2px;
+    text-transform:uppercase;
+    background: black;
+    color: white;
+    font-weight: bold;
+
+}
